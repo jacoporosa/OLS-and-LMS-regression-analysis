@@ -12,6 +12,6 @@ The objective of the project was to train, test and compare two regression analy
 The OLS model performed a bit better on both MSE and MdAE than LMS.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/28d2e055-eaf0-4dcf-b8b9-d82f87a80fe5" alt="Training_set" width="293" height="240" />
-  <img src="https://github.com/user-attachments/assets/0b95e01a-29c3-4546-b47d-ada0b3c31f79" alt="comparison_after" width="293" height="240" />
+  <img src="https://github.com/user-attachments/assets/28d2e055-eaf0-4dcf-b8b9-d82f87a80fe5" alt="Training_set" width="380" height="311" />
+  <img src="https://github.com/user-attachments/assets/0b95e01a-29c3-4546-b47d-ada0b3c31f79" alt="comparison_after" width="380" height="311" />
 </p>
